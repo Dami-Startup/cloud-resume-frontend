@@ -1,0 +1,10 @@
+# macOS metadata
+.DS_Store
+
+# Vim temporary and swap files
+*.swp
+*.swo
+*~
+
+# Local development logs
+*.log
